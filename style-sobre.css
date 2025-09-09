@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: white;
+    position: relative;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #4CAF50;
+    font-style: italic;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #4CAF50;
+}
+
+/* Main Content */
+.main-content {
+    display: flex;
+    align-items: flex-start;
+    padding: 60px 40px;
+    gap: 60px;
+}
+
+.content-left {
+    flex: 0 0 400px;
+}
+
+.content-right {
+    flex: 1;
+    padding-top: 40px;
+}
+
+/* Photo Container */
+.photo-container {
+    position: relative;
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* If no image is provided, show a placeholder */
+.photo-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    z-index: -1;
+}
+
+/* Text Content */
+.name {
+    font-size: 42px;
+    font-weight: bold;
+    color: #D328BF;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.intro {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.description {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.description:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 40px;
+    }
+
+    .content-left {
+        flex: none;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .photo-container {
+        width: 300px;
+        height: 375px;
+    }
+
+    .content-right {
+        padding-top: 0;
+    }
+
+    .name {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .intro {
+        text-align: center;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .photo-container {
+        width: 250px;
+        height: 315px;
+    }
+
+    .name {
+        font-size: 28px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+}

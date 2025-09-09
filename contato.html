@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Julia Revoredo</title>
+    <link rel="stylesheet" href="style-contato.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html"><div class="logo">JR</div></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="sobre-mim.html">SOBRE MIM</a></li>
+                    <li><a href="contato.html" class="active">CONTATO</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <div class="content-left">
+                <div class="illustration-container">
+                    
+                    <img src="./assets/Imagem avatar.png" alt="Ilustração de pessoa" class="person-illustration">
+                </div>
+
+                <div class="contact-icons">
+                    <div class="contact-icon">
+                        <a href="mailto:juliarafaela3001@gmail.com" target="_blank"><img src="./assets/email.svg" alt="Email"></a>
+                    </div>
+                    <div class="contact-icon">
+                        <a href="https://wa.me/5581983181705?text=Ol%C3%A1%20J%C3%BAlia%2C%20vi%20seu%20portif%C3%B3lio%20e%20queria%20entrar%20em%20contato%2C%20est%C3%A1%20dispon%C3%ADvel%3F" target="_blank"><img src="./assets/phone-call.svg" alt="Telefone"></a>
+                    </div>
+                    <div class="contact-icon">
+                        <a href="https://www.linkedin.com/in/julia-revoredo-69633735a/" target="_blank"><img src="./assets/linkedin.svg" alt="LinkedIn"></a>
+                    </div>
+                </div>
+
+                <div class="download-section">
+                    <a href="./files/Curriculo Julia.pdf" target="_blank"><button class="download-btn">
+                        <img src="./assets/download.svg" alt="Download">
+                        Baixe meu currículo
+                    </button></a>
+                </div>
+            </div>
+
+            <div class="content-right">
+                <h1 class="title">Entre Em Contato</h1>
+                <p class="subtitle">Preencha o formulário abaixo.</p>
+
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="primeiro-nome">Primeiro nome</label>
+                            <input type="text" id="primeiro-nome" name="primeiro-nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sobrenome">Sobrenome</label>
+                            <input type="text" id="sobrenome" name="sobrenome" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Endereço de email <span class="required">(obrigatório)</span></label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="assunto">Assunto <span class="optional">(obrigatório)</span></label>
+                        <input type="text" id="assunto" name="assunto" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem <span class="optional">(obrigatório)</span></label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">ENVIAR</button>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
